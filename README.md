@@ -2,7 +2,7 @@
 
 Daily coverage of **Recursive Self-Improvement (RSI)** and related research on arXiv, with curated papers, **[EN / ZH] bilingual abstracts**, original paper figures, mechanism analysis, and research ideas for limited compute budgets.
 
-**Latest digest: [2026-12-25 · 31 papers](daily/2026/2026-12-25.md)**
+**Latest digest: [2026-12-26 · 30 papers](daily/2026/2026-12-26.md)**
 
 The first run covers the official **2026-10-09 New submissions** batch. The collection date and announcement batch date are recorded separately.
 
@@ -28,6 +28,7 @@ The main list includes official **New submissions**, deduplicated by arXiv ID. C
 
 | Collection date (Beijing) | Official batch | Papers | A / B / C | Digest |
 |---|---|---:|---|---|
+| 2026-12-26 | 2026-12-25 | 30 | 15 / 4 / 11 | [Read](daily/2026/2026-12-26.md) |
 | 2026-12-25 | 2026-12-24 | 31 | 10 / 12 / 9 | [Read](daily/2026/2026-12-25.md) |
 | 2026-12-24 | 2026-12-23 | 28 | 12 / 6 / 10 | [Read](daily/2026/2026-12-24.md) |
 | 2026-12-23 | 2026-12-22 | 44 | 26 / 8 / 10 | [Read](daily/2026/2026-12-23.md) |
